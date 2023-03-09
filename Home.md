@@ -1,0 +1,12 @@
+# ### Welcome to the HangManipal wiki!
+![image](https://user-images.githubusercontent.com/88170351/223950814-83da20c7-88d4-483a-9273-c902a6754e63.png)
+![image](https://user-images.githubusercontent.com/88170351/223951476-23d74899-51fb-4e30-b853-3997eaa9b1f9.png)
+![image](https://user-images.githubusercontent.com/88170351/223951515-39fb1b77-53db-4de2-b57c-5c43bce6dfd8.png)
+![image](https://user-images.githubusercontent.com/88170351/223951554-15a2023e-5bb9-4c3f-acbe-196f32298c73.png)
+![image](https://user-images.githubusercontent.com/88170351/223951602-841b35b7-45fc-4d40-95a8-36805b559ed6.png)
+![image](https://user-images.githubusercontent.com/88170351/223951670-df35c2d6-f6be-47f8-9f48-7b597b9a8977.png)
+![image](https://user-images.githubusercontent.com/88170351/223951728-a20c6c2c-495e-4fb3-801e-8cfc3ffb32b2.png)
+![image](https://user-images.githubusercontent.com/88170351/223951782-16a3afae-721e-4a90-8901-a2e32f13aec3.png)
+![image](https://user-images.githubusercontent.com/88170351/223951853-542e6901-95fa-459a-b49e-7af1d0dded41.png)
+![image](https://user-images.githubusercontent.com/88170351/223951895-85c40661-c5e3-4232-b6b8-334e528e1951.png)
+![image](https://user-images.githubusercontent.com/88170351/223951968-a7775bee-d4f4-4f71-9340-65af2300d84e.png)
