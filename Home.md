@@ -1,4 +1,4 @@
-# ### Welcome to the HangManipal wiki!
+# Welcome to the HangManipal wiki!
 ![image](https://user-images.githubusercontent.com/88170351/223950814-83da20c7-88d4-483a-9273-c902a6754e63.png)
 ![image](https://user-images.githubusercontent.com/88170351/223951476-23d74899-51fb-4e30-b853-3997eaa9b1f9.png)
 ![image](https://user-images.githubusercontent.com/88170351/223951515-39fb1b77-53db-4de2-b57c-5c43bce6dfd8.png)
